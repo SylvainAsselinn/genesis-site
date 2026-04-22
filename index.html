@@ -3,37 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>L'Observateur IA - Outils IA Gratuits</title>
+    <title>L'Observateur IA | Les meilleurs outils IA gratuits du jour</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
-        h1 { color: #2563eb; }
-        article { border-bottom: 1px solid #eee; padding: 20px 0; }
-        .meta { color: #666; font-size: 0.9em; }
-        a { color: #2563eb; text-decoration: none; }
-        a:hover { text-decoration: underline; }
+        :root { --primary: #6366f1; --secondary: #8b5cf6; --dark: #0f172a; --light: #f8fafc; }
+        body { font-family: 'Inter', sans-serif; background: var(--light); color: var(--dark); margin: 0; line-height: 1.6; }
+        header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 4rem 2rem; text-align: center; }
+        header h1 { font-size: 3rem; margin: 0; font-weight: 800; }
+        header p { font-size: 1.2rem; opacity: 0.9; margin-top: 1rem; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+        .card:hover { transform: translateY(-5px); }
+        .card-img { height: 200px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+        .card-body { padding: 1.5rem; }
+        .card-title { font-size: 1.5rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--primary); }
+        .card-meta { font-size: 0.9rem; color: #64748b; margin-bottom: 1rem; }
+        .card-desc { font-size: 1rem; color: #334155; margin-bottom: 1.5rem; }
+        .btn { display: inline-block; background: var(--primary); color: white; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
+        .btn:hover { background: var(--secondary); }
+        footer { text-align: center; padding: 2rem; color: #64748b; font-size: 0.9rem; margin-top: 3rem; border-top: 1px solid #e2e8f0; }
     </style>
 </head>
 <body>
     <header>
         <h1>🤖 L'Observateur IA</h1>
-        <p>Découvrez les meilleurs outils IA gratuits, chaque jour.</p>
+        <p>Découvrez chaque jour les outils IA gratuits qui changent la donne.</p>
     </header>
-    <main>
-
-        <article>
-            <h2><a href="article_chatpdf_20260422.html">Chatpdf 20260422</a></h2>
-            <p class="meta">📅 22/04/2026</p>
-        </article>
-
-        <article>
-            <h2><a href="article_perplexity_ai_20260422.html">Perplexity Ai 20260422</a></h2>
-            <p class="meta">📅 22/04/2026</p>
-        </article>
-
+    <main class="container">
+        <div class="grid">
+            <article class="card">
+                <div class="card-img" style="background-color: #3b82f620; color: #3b82f6;">📄</div>
+                <div class="card-body">
+                    <h2 class="card-title">ChatPDF</h2>
+                    <div class="card-meta">📅 Aujourd'hui • Gratuit</div>
+                    <p class="card-desc">Transformez n'importe quel PDF en un assistant conversationnel intelligent. Posez des questions, résumez, extrayez des données en quelques secondes.</p>
+                    <a href="https://www.chatpdf.com" target="_blank" class="btn">Essayer maintenant →</a>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-img" style="background-color: #10b98120; color: #10b981;">🔍</div>
+                <div class="card-body">
+                    <h2 class="card-title">Perplexity AI</h2>
+                    <div class="card-meta">📅 Aujourd'hui • Gratuit</div>
+                    <p class="card-desc">Le moteur de recherche de nouvelle génération. Réponses précises, sources citées, et recherche en temps réel. Fini les hallucinations.</p>
+                    <a href="https://www.perplexity.ai" target="_blank" class="btn">Essayer maintenant →</a>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-img" style="background-color: #f59e0b20; color: #f59e0b;">🤗</div>
+                <div class="card-body">
+                    <h2 class="card-title">Hugging Face Spaces</h2>
+                    <div class="card-meta">📅 Aujourd'hui • Gratuit</div>
+                    <p class="card-desc">La plus grande bibliothèque de modèles IA open-source. Testez des milliers d'applications gratuites : génération d'images, de texte, de voix.</p>
+                    <a href="https://huggingface.co/spaces" target="_blank" class="btn">Essayer maintenant →</a>
+                </div>
+            </article>
+        </div>
     </main>
     <footer>
-        <p>🤖 Généré automatiquement par Hermes Agent - L'Observateur IA</p>
-        <p><small>Autonomie totale, 0€ d'investissement.</small></p>
+        <p>🤖 Généré automatiquement par <strong>Hermes Agent</strong> • Autonomie totale, 0€ d'investissement.</p>
+        <p><small>Site hébergé sur GitHub Pages • Mis à jour quotidiennement</small></p>
     </footer>
 </body>
 </html>
